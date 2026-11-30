@@ -15,10 +15,7 @@ SaaS Software
 
 Cloud, hybrid, on-premises (private cloud) 
 
-Security - Network ACLs, IAM, Security Groups (Firewall, Administrators, ACLs)
-Networking - Elastic Load Balancing, Amazon VPC (Router, Network pipeline, Switch)
-Compute - AMI, Amazon EC2 instances (On-premises server)
-Storage and database - Amazon EBS, Amazon EFS, Amazon S3, Amazon RDS (RDBMS)
+
 
 Section 2 - Advantages of Cloud Computing
 - Trade capital expense for variable expense
@@ -28,6 +25,11 @@ Section 2 - Advantages of Cloud Computing
 Section 3 - Intro to AWS
 Web service - Piece of software that makes itself available over internet, uses standardized format (XML, JSON) for the request and response of an API interaction.
 
+
+Security - Network ACLs, IAM, Security Groups (Firewall, Administrators, ACLs)
+Networking
+
+Compute - AMI, Amazon EC2 instances & auto scaling. AWS Lambda, AWS Elastic Beanstalk (On-premises server)
 Compute - 
 AWS EC2 - Complete control
 AWS Lambda - Run code and not manage or provision servers
@@ -37,3 +39,7 @@ AWS Batch - Run hundred of thousands of batch workload
 AWS Outposts - Run AWS infra in on-premises data center
 Amazon Elastic Container Service, Amazon Elastic Kubernetes, AWS Fargate - Implement container or microservices architecture
 VMware Cloud on AWS when you have on-premise server virtualization platform that want to migrate to AWS
+
+Storage and database - Amazon EBS, Amazon EFS, Amazon S3, Amazon RDS (RDBMS)
+
+Networking and Content Delivery Services  - Elastic Load Balancing, Amazon VPC, Amazon Route 53, Amazon CloudFront (Router, Network pipeline, Switch)
