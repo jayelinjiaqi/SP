@@ -1,0 +1,12 @@
+Cloud computing model
+-Flexible
+-Undifferentiated heavy-lifting tasks 
+
+IaaS Infra
+- More control over IT resources 
+
+PaaS Platform
+-Lesser control than infra 
+
+SaaS Software
+-Least control
