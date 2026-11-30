@@ -27,3 +27,13 @@ Section 2 - Advantages of Cloud Computing
 
 Section 3 - Intro to AWS
 Web service - Piece of software that makes itself available over internet, uses standardized format (XML, JSON) for the request and response of an API interaction.
+
+Compute - 
+AWS EC2 - Complete control
+AWS Lambda - Run code and not manage or provision servers
+AWS Elastic beanstalk - Provision service and then deploy, manage and scales application automatically
+AWS Lightsail - Cloud platform for simple web app. Use when just want to launch web app
+AWS Batch - Run hundred of thousands of batch workload
+AWS Outposts - Run AWS infra in on-premises data center
+Amazon Elastic Container Service, Amazon Elastic Kubernetes, AWS Fargate - Implement container or microservices architecture
+VMware Cloud on AWS when you have on-premise server virtualization platform that want to migrate to AWS
