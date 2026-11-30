@@ -1,3 +1,4 @@
+Section 1 - Cloud Concepts Overview
 Cloud computing model
 -Flexible
 -Undifferentiated heavy-lifting tasks 
@@ -18,3 +19,11 @@ Security - Network ACLs, IAM, Security Groups (Firewall, Administrators, ACLs)
 Networking - Elastic Load Balancing, Amazon VPC (Router, Network pipeline, Switch)
 Compute - AMI, Amazon EC2 instances (On-premises server)
 Storage and database - Amazon EBS, Amazon EFS, Amazon S3, Amazon RDS (RDBMS)
+
+Section 2 - Advantages of Cloud Computing
+- Trade capital expense for variable expense
+- Increase speed and agility 
+- Focus on business instead of infra 
+
+Section 3 - Intro to AWS
+Web service - Piece of software that makes itself available over internet, uses standardized format (XML, JSON) for the request and response of an API interaction.
