@@ -14,7 +14,7 @@ SaaS Software
 
 Cloud, hybrid, on-premises (private cloud) 
 
-Security - Network ACLs, IAM, Security Groups
-Networking - Elastic Load Balancing, Amazon VPC
-Compute - AMI, Amazon EC2 instances
-Storage and database - Amazon EBS, Amazon EFS, Amazon S3, Amazon RDS
+Security - Network ACLs, IAM, Security Groups (Firewall, Administrators, ACLs)
+Networking - Elastic Load Balancing, Amazon VPC (Router, Network pipeline, Switch)
+Compute - AMI, Amazon EC2 instances (On-premises server)
+Storage and database - Amazon EBS, Amazon EFS, Amazon S3, Amazon RDS (RDBMS)
